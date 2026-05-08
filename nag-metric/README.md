@@ -163,6 +163,7 @@ In any Claude Code session, attach a screenshot and run:
 ## When to use it
 
 - **Design reviews** — score a screen before shipping to flag attention overload
+- **Hierarchy acid test** — verify that users will see what you want them to see first, in the order you intend
 - **Flow audits** — find which pages have the highest interruption density
 - **Prioritization** — rank screens by Nag Score to decide what to fix first
 - **Before/after** — measure whether a redesign actually reduces interruption
